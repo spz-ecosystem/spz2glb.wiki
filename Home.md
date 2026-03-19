@@ -1,125 +1,153 @@
 # spz2glb Wiki
 
-欢迎使用 spz2glb - SPZ 到 GLB 转换器！
+Welcome to spz2glb - SPZ to GLB Converter!
 
-## 📚 目录
+## Table of Contents
 
-### 入门指南
-- [[Home|主页]] - 欢迎页面
-- [[Installation|安装指南]] - 详细安装步骤
-- [[Quick Start|快速开始]] - 5 分钟上手
+### Getting Started
+- [[Home]] - Welcome page
+- [[Installation]] - Installation guide
+- [[Quick Start]] - Quick start guide
 
-### 使用文档
-- [[Usage|使用方法]] - 命令行参数和示例
-- [[Verification|三层验证]] - 验证工具使用
-- [[Batch Processing|批量处理]] - 批量转换技巧
+### Usage
+- [[Usage]] - Command line usage
+- [[Verification]] - Three-layer verification
+- [[Batch Processing]] - Batch processing
 
-### 技术文档
-- [[SPZ Format|SPZ 格式]] - SPZ 文件格式详解
-- [[GLB Structure|GLB 结构]] - 输出 GLB 文件结构
-- [[Extensions|扩展说明]] - KHR_gaussian_splatting_compression_spz_2
+### Technical
+- [[SPZ Format]] - SPZ file format
+- [[GLB Structure]] - GLB file structure
+- [[Extensions]] - KHR_gaussian_splatting_compression_spz_2
 
-### 高级主题
-- [[Performance|性能优化]] - 性能调优指南
-- [[Troubleshooting|故障排除]] - 常见问题解决
-- [[FAQ|常见问题]] - FAQ
+### Advanced
+- [[Performance]] - Performance optimization
+- [[Troubleshooting]] - Troubleshooting
+- [[FAQ]] - FAQ
 
-### 开发
-- [[Building|构建指南]] - 从源码构建
-- [[Testing|测试]] - 测试框架说明
-- [[Contributing|贡献指南]] - 如何贡献代码
+### Development
+- [[Building]] - Building from source
+- [[Testing]] - Testing
+- [[Contributing]] - Contributing
 
 ---
 
-## 🚀 快速链接
+## Quick Links
 
-- **GitHub 仓库**: https://github.com/spz-ecosystem/spz2glb
+- **GitHub Repo**: https://github.com/spz-ecosystem/spz2glb
 - **Releases**: https://github.com/spz-ecosystem/spz2glb/releases
 - **Issues**: https://github.com/spz-ecosystem/spz2glb/issues
-- **Discussions**: https://github.com/spz-ecosystem/spz2glb/discussions
+- **Online Version (WASM)**: https://spz-ecosystem.github.io/spz2glb/
 
 ---
 
-## 📦 最新版本
+## Online Version (WASM)
 
-当前最新版本：**v1.0.1**
+**No installation required - convert SPZ files directly in your browser!**
 
-- ✅ C++17 完全兼容
-- ✅ 零警告编译
-- ✅ 跨平台支持（Windows/Linux/macOS）
-- ✅ 三层验证工具
-- ✅ CI/CD 自动化构建
+Visit: https://spz-ecosystem.github.io/spz2glb/
 
----
+### Features
 
-## 💡 什么是 spz2glb？
+- Convert SPZ to GLB directly in browser
+- No file upload - all processing happens locally
+- Works on Windows, macOS, Linux, and mobile browsers
+- Clean drag-and-drop interface
 
-spz2glb 是一个高性能的 SPZ 到 GLB 转换器，支持：
+### Privacy
 
-- **SPZ 格式**: Gaussian Splatting 压缩格式
-- **GLB 输出**: glTF 2.0 二进制格式
-- **SPZ_2 扩展**: KHR_gaussian_splatting_compression_spz_2
-- **无损转换**: 压缩流模式，保持原始数据完整
-- **跨平台**: Windows、Linux、macOS 全支持
+All conversion happens locally in your browser. Your files are never uploaded to any server.
 
 ---
 
-## 🎯 主要特性
+## Latest Version
 
-1. **高性能转换**
-   - 原生 C++ 实现
-   - 零拷贝数据传输
-   - 优化的内存管理
+Current version: **v1.1.0**
 
-2. **三层验证**
-   - Layer 1: GLB 结构验证
-   - Layer 2: 二进制无损验证 (MD5)
-   - Layer 3: 解码一致性验证
-
-3. **跨平台支持**
-   - 预编译二进制
-   - 一键编译
-   - CI/CD 自动化
-
-4. **严格质量**
-   - C++17 标准
-   - 零警告编译
-   - 完整测试覆盖
+- C++17 compatible
+- Zero warning compilation
+- Cross-platform (Windows/Linux/macOS)
+- **WASM support** - Run in browser
+- Three-layer verification
+- CI/CD automated builds
 
 ---
 
-## 📖 快速开始
+## What is spz2glb?
+
+spz2glb is a high-performance SPZ to GLB converter:
+
+- **SPZ Format**: Gaussian Splatting compression format
+- **GLB Output**: glTF 2.0 binary format
+- **SPZ_2 Extension**: KHR_gaussian_splatting_compression_spz_2
+- **Lossless Conversion**: Compression stream mode preserves data
+- **Cross-Platform**: Windows, Linux, macOS support
+- **WASM**: Run directly in browser
+
+---
+
+## Key Features
+
+1. **High Performance**
+   - Native C++ implementation
+   - Zero-copy data transfer
+   - Optimized memory management
+
+2. **Three-Layer Verification**
+   - Layer 1: GLB structure validation
+   - Layer 2: Binary lossless validation (MD5)
+   - Layer 3: Decode consistency validation
+
+3. **Cross-Platform Support**
+   - Pre-compiled binaries
+   - One-click build
+   - CI/CD automation
+   - WASM browser support
+
+4. **Quality**
+   - C++17 standard
+   - Zero warning compilation
+   - Complete test coverage
+
+---
+
+## Quick Start
+
+### Online Version (Recommended)
+
+No installation needed! Visit https://spz-ecosystem.github.io/spz2glb/
+
+### Download Pre-compiled
 
 ```bash
-# 下载预编译版本
 # Windows
-curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.0.1/spz2glb-windows-x64.exe -o spz2glb.exe
+curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.1.0/spz2glb-windows-x64.exe -o spz2glb.exe
 
 # Linux
-curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.0.1/spz2glb-linux-x64 -o spz2glb
+curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.1.0/spz2glb-linux-x64 -o spz2glb
 chmod +x spz2glb
 
 # macOS
-curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.0.1/spz2glb-macos-x64 -o spz2glb
+curl -L https://github.com/spz-ecosystem/spz2glb/releases/download/v1.1.0/spz2glb-macos-x64 -o spz2glb
 chmod +x spz2glb
 
-# 使用
+# Usage
 ./spz2glb input.spz output.glb
 
-# 验证
+# Verify
 ./spz_verify all input.spz output.glb
 ```
 
 ---
 
-## 🔗 相关资源
+## Related Resources
 
 - **fastgltf**: https://github.com/spycrab/fastgltf
 - **simdjson**: https://github.com/simdjson/simdjson
 - **glTF**: https://www.khronos.org/gltf/
 - **Gaussian Splatting**: https://github.com/graphdeco-inria/gaussian-splatting
+- **Emscripten**: https://emscripten.org/ (WASM build)
 
 ---
 
-**最后更新**: 2026-03-08  
-**版本**: v1.0.1
+**Last Updated**: 2026-03-19
+**Version**: v1.1.0
